@@ -10,7 +10,7 @@
   // 옛 주소(/youthit-routine/...)를 새 주소(/routine/...)로 이동 — 뒤에 붙은 파일 이름·?routine=번호·#해시를 그대로 유지
   var p = location.pathname.replace(/^\/youthit-routine(\/|$)/, '/routine/');
   if (p.indexOf('/routine/') !== 0) p = '/routine/';
-  location.replace(p + location.search + location.hash);
+  location.replace('https://youthit.youthvoice.or.kr' + p + location.search + location.hash);
 })();
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=/routine/"></noscript>
