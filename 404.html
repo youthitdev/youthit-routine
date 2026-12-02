@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한끗루틴 — 새 주소로 이동 중</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  // 옛 주소(/youthit-routine/...)를 새 주소(/routine/...)로 이동 — 뒤에 붙은 파일 이름·?routine=번호·#해시를 그대로 유지
+  var p = location.pathname.replace(/^\/youthit-routine(\/|$)/, '/routine/');
+  if (p.indexOf('/routine/') !== 0) p = '/routine/';
+  location.replace(p + location.search + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/routine/"></noscript>
+</head>
+<body style="font-family:-apple-system,'Apple SD Gothic Neo',sans-serif;text-align:center;padding:60px 20px;color:#333;">
+  <p>한끗루틴이 새 주소로 이사했어요.</p>
+  <p><a href="/routine/" style="color:#2E33BC;font-weight:700;">https://youthit.youthvoice.or.kr/routine/</a></p>
+</body>
+</html>
